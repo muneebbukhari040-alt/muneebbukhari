@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ===== SITE_URL =====
+     Link previews (WhatsApp, LinkedIn, X) need the full web address of the site.
+     After you deploy, replace https://muneebbukhari.vercel.app in the 4 lines below with your live address,
+     for example https://muneebbukhari.vercel.app (no slash at the end). Nothing else needs changing. -->
+<link rel="canonical" href="https://muneebbukhari.vercel.app/">
+<meta property="og:url" content="https://muneebbukhari.vercel.app/">
+<meta property="og:image" content="https://muneebbukhari.vercel.app/images/og-image.jpg">
+<meta name="twitter:image" content="https://muneebbukhari.vercel.app/images/og-image.jpg">
+<!-- ===== end SITE_URL ===== -->
+<title>Muneeb Bukhari | Amazon Brand Manager, PPC & Account Management</title>
+<meta property="og:type" content="website">
+<meta name="description" content="Amazon PPC and account management for private label brands. $4.7M+ in ad sales managed, a brand launched from $0 to $1.14M, and 25,500+ SKUs managed. Every result shown with its screenshot.">
+<meta name="author" content="Muneeb Bukhari">
+
+<meta property="og:title" content="Muneeb Bukhari | Amazon Brand Manager">
+<meta property="og:description" content="PPC, listings, catalog and account health for private label brands on Amazon. Real results, with screenshots.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Muneeb Bukhari | Amazon Brand Manager">
+<meta name="twitter:description" content="PPC, listings, catalog and account health for private label brands on Amazon.">
+<meta name="theme-color" content="#0F2240">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F2240'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23FF9900'%3EMB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ===== Brand colors: change these to restyle the whole site =====
+   For the blue version from the brief, set --accent:#2563EB; --accent-ink:#1D4ED8; --accent-soft:#E7EEFD; */
+:root{
+  --navy:#0F2240; --navy-2:#162E52; --navy-3:#24406B;
+  --accent:#FF9900; --accent-ink:#B45F00; --accent-soft:#FFF1DB;
+  --ink:#16202E; --muted:#5A6576; --line:#E3E7EE;
+  --bg:#FFFFFF; --bg-soft:#EEF3FB;
+  --good:#16A34A;
+  --radius:18px; --shadow:0 1px 2px rgba(15,34,64,.06),0 10px 30px rgba(15,34,64,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul,ol{list-style:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.ic{flex:0 0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;font-size:16px;padding:14px 24px;border-radius:12px;transition:transform .15s ease,background .15s ease,box-shadow .15s ease;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--accent);color:var(--navy);box-shadow:0 6px 18px rgba(255,153,0,.28)}
+.btn-primary:hover{background:#FFAA2B}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.28);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.btn-dark{background:var(--navy);color:#fff}
+.btn-dark:hover{background:var(--navy-2)}
+.btn-line{border:1.5px solid var(--line);background:#fff;color:var(--ink)}
+.btn-line:hover{border-color:var(--navy)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(15,34,64,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:17px}
+.logo i{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--accent);color:var(--navy);font-style:normal;font-size:13px;font-weight:800;letter-spacing:.5px}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a{color:#C9D3E3;font-size:15px;font-weight:500;transition:color .15s}
+.nav-links a:hover{color:#fff}
+.nav-links .btn{padding:10px 18px;font-size:15px;color:var(--navy)}
+.menu-btn{display:none;color:#fff;width:44px;height:44px;place-items:center;border-radius:10px}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:22px;height:2px;background:#fff;border-radius:2px;position:relative;transition:.2s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-7px}.menu-btn span::after{top:7px}
+.nav.open .menu-btn span{background:transparent}
+.nav.open .menu-btn span::before{top:0;transform:rotate(45deg)}
+.nav.open .menu-btn span::after{top:0;transform:rotate(-45deg)}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:72px 0 64px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:#C9D3E3;border:1px solid rgba(255,255,255,.14);padding:7px 14px;border-radius:40px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:clamp(38px,5.4vw,64px);line-height:1.05;letter-spacing:-.03em;font-weight:800;margin:22px 0 18px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{font-size:clamp(17px,1.6vw,19px);color:#C3CEDF;max-width:560px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-cta .btn{padding:13px 18px;font-size:15px}
+.open-line{display:flex;align-items:center;gap:9px;margin-top:18px;color:#E6ECF5;font-size:15px;font-weight:500}
+.open-line i{width:9px;height:9px;border-radius:50%;background:var(--good);box-shadow:0 0 0 4px rgba(22,163,74,.2);flex:0 0 auto}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;color:#93A3BC;font-size:14px}
+.hero-meta span{display:inline-flex;align-items:center;gap:7px}
+.photo{position:relative;max-width:420px;margin-left:auto;width:100%}
+.photo-frame{position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--accent);border-radius:26px}
+.photo img{position:relative;border-radius:24px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.photo .chip{position:absolute;background:#fff;color:var(--ink);border-radius:14px;padding:11px 15px;box-shadow:0 14px 34px rgba(0,0,0,.25);font-size:13px;line-height:1.35}
+.photo .chip b{display:block;font-size:14px}
+.chip-open{left:-26px;bottom:44px;display:flex;align-items:center;gap:10px}
+.chip-open i{width:10px;height:10px;border-radius:50%;background:var(--good);box-shadow:0 0 0 4px rgba(22,163,74,.18)}
+.chip-cert{right:-22px;top:34px}
+.chip-cert small{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);margin-top:60px;border-top:1px solid rgba(255,255,255,.1)}
+.stats li{padding:26px 18px 0 0}
+.stats li+li{padding-left:22px;border-left:1px solid rgba(255,255,255,.1)}
+.stats b{display:block;font-size:clamp(28px,3vw,38px);font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stats span{color:#93A3BC;font-size:14px}
+
+/* sections */
+section{padding:96px 0}
+.soft{background:var(--bg-soft)}
+.head{max-width:720px;margin-bottom:44px}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink)}
+.head h2{font-size:clamp(30px,3.6vw,44px);line-height:1.12;letter-spacing:-.025em;font-weight:800;color:var(--navy);margin-top:10px}
+.head p{color:var(--muted);font-size:18px;margin-top:14px}
+
+/* results chips */
+.results-band{padding:22px 0;background:var(--bg-soft);border-bottom:1px solid var(--line)}
+.results-band .wrap{display:flex;align-items:center;gap:16px}
+.rlabel{flex:0 0 auto;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink)}
+.rchips{display:flex;flex-wrap:wrap;gap:8px;min-width:0}
+.rchip{display:inline-block;background:#fff;border:1.5px solid var(--line);border-radius:30px;padding:7px 14px;font-size:14px;font-weight:600;color:var(--navy);white-space:nowrap;transition:.15s}
+.rchip:hover{border-color:var(--accent);color:var(--accent-ink);transform:translateY(-1px)}
+
+/* case studies */
+.privacy{display:inline-flex;align-items:center;gap:8px;background:var(--accent-soft);color:#7A4300;font-size:14px;font-weight:500;padding:8px 14px;border-radius:10px;margin-top:18px}
+.case{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:start;padding:48px 0;border-top:1px solid var(--line)}
+.case:first-of-type{border-top:0;padding-top:8px}
+.case:nth-of-type(even) .case-media{order:2}
+.case-media{position:sticky;top:96px}
+.shot{display:block;width:100%;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative;transition:transform .2s,box-shadow .2s}
+.shot:hover{box-shadow:var(--shadow)}
+.shot.main{padding:12px;overflow:visible}
+.shot.main img{border-radius:6px;width:100%}
+.proof-badge{position:absolute;left:16px;top:-15px;z-index:1;display:inline-flex;align-items:baseline;gap:6px;background:var(--navy);color:#DCE3EE;font-size:13px;font-weight:500;padding:7px 12px;border-radius:30px;box-shadow:0 6px 16px rgba(15,34,64,.25)}
+.proof-badge b{color:var(--accent);font-size:15px;font-weight:800}
+.no-shots{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;min-height:260px;border:2px dashed #CBD3DF;border-radius:14px;background:var(--bg-soft);padding:28px;color:var(--muted)}
+.no-shots .ic{color:var(--accent-ink)}
+.no-shots b{color:var(--navy);font-size:18px}
+.no-shots span{font-size:14px}
+.zoom{position:absolute;right:20px;bottom:20px;display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;background:rgba(15,34,64,.88);color:#fff;padding:7px 12px;border-radius:30px;opacity:0;transform:translateY(4px);transition:.2s}
+.shot.main:hover .zoom,.shot.main:focus-visible .zoom{opacity:1;transform:none}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px;margin-top:10px}
+.shot.thumb{padding:5px;aspect-ratio:16/10}
+.shot.thumb img{width:100%;height:100%;object-fit:contain;border-radius:4px}
+.shot.thumb:hover{transform:translateY(-2px)}
+.shot-count{font-size:13px;color:var(--muted);margin-top:10px}
+.case-tag{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600;color:var(--accent-ink)}
+.case-tag span{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--navy);color:var(--accent);font-weight:800;font-size:13px}
+.case h3{font-size:clamp(26px,2.8vw,34px);line-height:1.15;letter-spacing:-.02em;color:var(--navy);margin:14px 0 8px;font-weight:800}
+.case-meta{color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.case-meta i{width:4px;height:4px;border-radius:50%;background:#B7C0CD}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 28px}
+.badges li{flex:1 1 130px;background:var(--bg-soft);border-radius:12px;padding:12px 14px}
+.badges b{display:block;font-size:21px;font-weight:800;color:var(--navy);line-height:1.2;letter-spacing:-.01em}
+.badges span{font-size:13px;color:var(--muted);line-height:1.35;display:block;margin-top:2px}
+.story{display:grid;gap:20px}
+.story h4{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);margin-bottom:6px}
+.story p{color:#3A4554}
+.did li{display:flex;gap:10px;color:#3A4554;margin-top:6px}
+.did .ic{color:var(--accent-ink);margin-top:4px}
+.result{background:var(--navy);color:#fff;border-radius:14px;padding:18px 20px}
+.result h4{color:var(--accent)}
+.result p{color:#DCE3EE}
+
+/* testimonials */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.quote{background:#fff;border-radius:var(--radius);padding:26px 24px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.stars-row{display:flex;align-items:center;gap:10px}
+.stars{font-size:20px;letter-spacing:2px;background:linear-gradient(90deg,var(--accent) calc(var(--r) / 5 * 100%),#D5DBE5 0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rating{font-size:14px;font-weight:700;color:var(--navy)}
+.quote blockquote{font-size:17px;color:#2C3644;margin:16px 0 20px;flex:1}
+.quote figcaption{border-top:1px solid var(--line);padding-top:14px}
+.quote figcaption b{display:block;color:var(--navy)}
+.quote figcaption span{display:block;color:var(--muted);font-size:14px}
+.quote figcaption small{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
+
+/* services */
+.svcs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc{background:#fff;border-radius:var(--radius);padding:26px 24px;box-shadow:var(--shadow)}
+.svc-ic{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:var(--accent-soft);color:var(--accent-ink);margin-bottom:18px}
+.svc h3{font-size:18px;line-height:1.3;color:var(--navy);font-weight:700}
+.svc p{color:var(--muted);font-size:15px;margin-top:8px}
+.audit{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;margin-top:28px;background:var(--navy);color:#fff;border-radius:22px;padding:34px 38px}
+.audit h3{font-size:clamp(22px,2.4vw,28px);font-weight:800;letter-spacing:-.02em}
+.audit h3 em{font-style:normal;color:var(--accent)}
+.audit p{color:#C3CEDF;margin-top:6px;max-width:560px}
+.audit .btns{display:flex;gap:10px;flex-wrap:wrap}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.steps li{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px}
+.steps li:not(:last-child)::after{content:"";position:absolute;top:50px;right:-14px;width:10px;height:10px;border-top:2px solid var(--accent);border-right:2px solid var(--accent);transform:rotate(45deg);z-index:1}
+.num{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--accent);font-weight:800;font-size:18px}
+.steps h3{font-size:20px;color:var(--navy);margin-top:18px}
+.steps p{color:var(--muted);font-size:15px;margin-top:6px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.about-text p{color:#3A4554;font-size:17px;margin-bottom:16px}
+.about-text h3,.side h3{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);margin:30px 0 14px}
+.timeline{position:relative;padding-left:26px}
+.timeline::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding-bottom:24px}
+.timeline li::before{content:"";position:absolute;left:-26px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+.timeline .when{font-size:13px;font-weight:700;color:var(--accent-ink)}
+.timeline h4{font-size:18px;color:var(--navy);margin-top:2px}
+.timeline .org{font-weight:600;color:var(--ink);font-size:15px}
+.timeline p{color:var(--muted);font-size:15px;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips li{background:var(--bg-soft);color:var(--navy);font-weight:500;font-size:14px;padding:7px 13px;border-radius:9px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fact{background:var(--bg-soft);border-radius:14px;padding:16px 18px}
+.fact b{display:block;color:var(--navy);font-size:15px}
+.fact span{color:var(--muted);font-size:14px}
+.values{display:grid;gap:10px}
+.values li{display:flex;gap:12px;align-items:baseline;border-left:3px solid var(--accent);padding:4px 0 4px 14px}
+.values b{color:var(--navy);min-width:128px}
+.values span{color:var(--muted);font-size:15px}
+
+/* contact */
+.contact{background:var(--navy);color:#fff;text-align:center}
+.contact h2{font-size:clamp(32px,4.4vw,52px);font-weight:800;letter-spacing:-.03em;line-height:1.08}
+.contact h2 em{font-style:normal;color:var(--accent)}
+.contact .sub{color:#C3CEDF;font-size:18px;margin:16px auto 34px;max-width:560px}
+.contact-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.contact-list{display:grid;grid-template-columns:1fr 1fr 1.4fr 1fr;gap:14px;margin-top:48px;text-align:left}
+.contact-list a{display:flex;gap:12px;align-items:center;background:var(--navy-2);border:1px solid #263F66;border-radius:14px;padding:16px 18px;transition:.15s;min-width:0}
+.contact-list a:hover{border-color:var(--accent)}
+.contact-list .ic{color:var(--accent)}
+.contact-list small{display:block;color:#93A3BC;font-size:12px}
+.contact-list b{display:block;font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.contact-list span{min-width:0}
+footer{background:#0A1830;color:#93A3BC;font-size:14px;padding:28px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer nav{display:flex;gap:20px;flex-wrap:wrap}
+footer a:hover{color:#fff}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(6,14,28,.94);display:none;flex-direction:column;align-items:center;justify-content:center;padding:64px 70px 24px}
+.lb.open{display:flex}
+.lb figure{max-width:100%;max-height:100%;display:flex;flex-direction:column;align-items:center}
+.lb img{max-width:100%;max-height:calc(100vh - 150px);border-radius:8px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lb figcaption{color:#DCE3EE;font-size:15px;margin-top:14px;text-align:center;max-width:800px}
+.lb figcaption small{display:block;color:#8597B2;margin-top:2px}
+.lb-btn{position:absolute;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;font-size:26px;line-height:1;transition:.15s}
+.lb-btn:hover{background:rgba(255,255,255,.2)}
+.lb-close{top:14px;right:16px}
+.lb-prev{left:14px;top:50%;transform:translateY(-50%)}
+.lb-next{right:14px;top:50%;transform:translateY(-50%)}
+body.lock{overflow:hidden}
+
+
+
+.quote figcaption{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.rv-av{flex:0 0 40px;height:40px;border-radius:50%;background:var(--navy);color:#fff!important;font-weight:800;display:flex!important;align-items:center;justify-content:center;font-size:16px}
+.quote figcaption div{flex:1;min-width:0}
+.quote figcaption small{margin-top:0}
+.quote blockquote{font-size:16px}
+.quotes{display:block!important;columns:3;column-gap:18px}
+.quotes .quote{break-inside:avoid;margin-bottom:18px;width:100%}
+@media (max-width:1060px){.quotes{columns:2}}
+@media (max-width:600px){.quotes{columns:1}}
+.quotes .rv-more{display:none}
+.quotes.all .rv-more{display:flex}
+.rv-actions{text-align:center;margin-top:28px}
+.hero-proof{display:flex;align-items:center;gap:10px;margin-top:14px;color:#c9d4e6;font-size:14px}
+.hero-proof .stars{font-size:16px}
+
+/* reviews (screenshots) */
+.reviews{background:radial-gradient(1200px 500px at 15% 0%,#1d3a66 0%,transparent 60%),linear-gradient(180deg,var(--navy) 0%,#0b1a33 100%);color:#fff}
+.rv-head{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.rv-head .kicker{color:var(--accent)}
+.rv-head h2{color:#fff;margin-top:10px;font-size:clamp(30px,3.6vw,44px);line-height:1.12;letter-spacing:-.025em;font-weight:800}
+.rv-sub{color:#c9d4e6;font-size:17px;margin-top:14px;max-width:520px}
+.rv-head h2 em{font-style:normal;color:var(--accent)}
+.rv-summary{display:flex;gap:26px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:20px 24px}
+.rv-score{text-align:center;padding-right:24px;border-right:1px solid rgba(255,255,255,.15)}
+.rv-score b{display:block;font-size:44px;font-weight:800;line-height:1}
+.rv-score .stars{font-size:16px}
+.rv-summary ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;color:#c9d4e6;font-size:15px}
+.rv-summary li b{color:#fff}
+.rv-grid{columns:2;column-gap:22px}
+.rv-card{break-inside:avoid;margin:0 0 20px;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 20px 40px -24px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);transition:transform .25s ease}
+.rv-card:hover{transform:translateY(-3px)}
+.rv-card img{display:block;width:100%;height:auto}
+.rv-grid .rv-more{display:none}
+.rv-grid.all .rv-more{display:block}
+.rv-actions{text-align:center;margin-top:20px}
+.rv-btn{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
+.rv-btn:hover{border-color:var(--accent);color:var(--accent)}
+@media (max-width:1060px){.rv-head{grid-template-columns:1fr;gap:22px}}
+@media (max-width:760px){.rv-grid{columns:1}}
+@media (max-width:600px){.rv-summary{flex-direction:column;align-items:flex-start;gap:14px}.rv-score{border-right:0;padding:0;text-align:left;display:flex;gap:12px;align-items:center}}
+/* about photo */
+.about-photo{position:relative;margin:0 0 26px;border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:var(--navy);box-shadow:0 18px 40px -22px rgba(15,34,64,.55)}
+.about-photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block}
+.about-photo figcaption{position:absolute;left:14px;bottom:14px;background:rgba(15,34,64,.88);color:#fff;font-size:13px;font-weight:600;padding:8px 12px;border-radius:10px}
+.contact-avatar{width:92px;height:92px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);margin:0 auto 14px;display:block}
+/* reveal (only when JS runs) */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+
+/* responsive */
+@media (max-width:1060px){
+  .svcs{grid-template-columns:repeat(2,1fr)}
+  .quotes{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .steps li::after{display:none}
+  .contact-list{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .stats li:nth-child(4){border-left:0;padding-left:0}
+}
+@media (max-width:900px){
+  .nav-links{position:fixed;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--navy);padding:8px 20px 20px;border-bottom:1px solid rgba(255,255,255,.08);transform:translateY(-120%);transition:transform .25s ease;z-index:-1}
+  .nav.open .nav-links{transform:none}
+  .nav-links a{padding:14px 4px;border-bottom:1px solid rgba(255,255,255,.07);font-size:16px}
+  .nav-links .btn{margin-top:14px;padding:14px;border:0}
+  .menu-btn{display:grid}
+  .hero{padding:44px 0 48px}
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .photo{margin:0 auto;max-width:340px}
+  .case{grid-template-columns:1fr;gap:26px}
+  .case:nth-of-type(even) .case-media{order:0}
+  .case-media{position:static}
+  .about-grid{grid-template-columns:1fr;gap:20px}
+  section{padding:72px 0}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .btn{width:100%}
+  .hero-cta{flex-direction:column}
+  .chip-open{left:-8px}.chip-cert{right:-8px}
+  .photo-frame{inset:12px -10px -12px 10px}
+  .stats{grid-template-columns:1fr 1fr;margin-top:44px}
+  .stats li,.stats li+li{padding:20px 12px 0 0;border-left:0}
+  .stats li:nth-child(even){padding-left:16px;border-left:1px solid rgba(255,255,255,.1)}
+  .stats li:last-child{grid-column:1/-1}
+  .svcs,.steps,.contact-list,.facts,.quotes{grid-template-columns:1fr}
+  .badges{grid-template-columns:1fr 1fr}
+  .badges li{flex-basis:40%}
+  .audit{padding:26px 22px}
+  .audit .btns{width:100%}
+  .results-band .wrap{flex-direction:column;align-items:flex-start;gap:10px}
+  .rchip{font-size:13px;padding:6px 12px}
+  .lb{padding:60px 8px 20px}
+  .lb-prev,.lb-next{top:auto;bottom:16px;transform:none}
+  .lb img{max-height:calc(100vh - 190px)}
+  .values li{flex-direction:column;gap:0}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Muneeb Bukhari, home"><i>MB</i>Muneeb Bukhari</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#results">Results</a>
+      <a href="#cases">Case Studies</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-primary" href="https://www.upwork.com/freelancers/muneebb14" target="_blank" rel="noopener">Hire Me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>Amazon Brand Manager · PPC & Account Management</span>
+        <h1>I run Amazon brands like they're <em>my own.</em></h1>
+        <p class="lead">PPC, listings, catalog and account health for private label sellers on Amazon US, UK and EU. Every result on this page comes with the screenshot behind it.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://www.upwork.com/freelancers/muneebb14" target="_blank" rel="noopener">Hire me on Upwork <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn-ghost" href="https://wa.me/923410108459?text=Hi%20Muneeb%2C%20I%20found%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20my%20Amazon%20account." target="_blank" rel="noopener"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.7A8 8 0 1 1 21 12z"/></svg> Message on WhatsApp</a>
+        </div>
+        <a class="hero-proof" href="#reviews"><span class="stars" style="--r:5" aria-label="5 out of 5">★★★★★</span><span>5.0 from 16 client reviews</span></a>
+        <p class="open-line"><i></i>Open to full-time remote roles and freelance projects.</p>
+        <div class="hero-meta">
+          <span><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Jhelum, Pakistan · Remote worldwide</span>
+          <span><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg> Also Walmart, TikTok Shop and Shopify</span>
+        </div>
+      </div>
+      <div class="photo">
+        <div class="photo-frame" aria-hidden="true"></div>
+        <img src="images/muneeb-bukhari.jpg" alt="Muneeb Bukhari, Amazon Brand Manager" width="900" height="1125" fetchpriority="high">
+        <div class="chip chip-cert"><b>Amazon Ads certified</b><small>Sponsored Ads Advanced</small></div>
+        <div class="chip chip-open"><i></i><div><b>Open to new brands</b>5+ years on Amazon</div></div>
+      </div>
+    </div>
+    <ul class="stats" aria-label="Highlights">
+<li><b class="count" data-to="4.7" data-dec="1" data-pre="$" data-suf="M+">$4.7M+</b><span>ad sales managed</span></li>
+<li><b class="count" data-to="1.14" data-dec="2" data-pre="$" data-suf="M">$1.14M</b><span>brand launched from zero</span></li>
+<li><b class="count" data-to="3.4" data-dec="1" data-pre="" data-suf="x">3.4x</b><span>sales growth in 2026</span></li>
+<li><b class="count" data-to="25500" data-dec="0" data-pre="" data-suf="+">25,500+</b><span>SKUs managed</span></li>
+<li><b class="count" data-to="5" data-dec="0" data-pre="" data-suf="+">5+</b><span>years on Amazon</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="results-band" id="results" aria-label="Results at a glance">
+  <div class="wrap">
+    <p class="rlabel">Results at a glance</p>
+    <ul class="rchips">
+<li><a class="rchip" href="#case-launch">Launch $0 → $1.14M</a></li>
+<li><a class="rchip" href="#case-ppc">PPC $3.09M</a></li>
+<li><a class="rchip" href="#case-plateau">Plateau 3.4x</a></li>
+<li><a class="rchip" href="#case-growth">Growth 11.8x in 60 days</a></li>
+<li><a class="rchip" href="#case-q4">Q4 3x last year</a></li>
+<li><a class="rchip" href="#case-home-kitchen">ROAS 6.54</a></li>
+<li><a class="rchip" href="#case-catalog">Catalog 25,500+ SKUs</a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="cases">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">Case studies</p>
+      <h2>How the results happened</h2>
+      <p>The challenge, what I did and the result for each account, with the original Seller Central and Amazon Ads screenshots.</p>
+      <p class="privacy">Client names stay private. Brand names, SKUs and IDs are hidden in the screenshots.</p>
+    </div>
+
+<article class="case reveal" id="case-launch">
+  <div class="case-media"><div class="gallery-data" data-group="launch"><span hidden data-src="images/launch-business-report-2025.webp" data-cap="Business Report: $0 in December 2024 to $107,827.60 in November 2025"></span><span hidden data-src="images/launch-business-report-total.webp" data-cap="Business Report: $1,137,212.41 total sales to date"></span><span hidden data-src="images/launch-ads-lifetime.webp" data-cap="Amazon Ads, lifetime: $548,605.11 ad sales at 20.54% ACoS"></span><span hidden data-src="images/launch-ads-12-months.webp" data-cap="Amazon Ads, last 12 months: $364,950.44 ad sales at 21.13% ACoS"></span></div><button class="shot main" data-group="launch" data-index="0" aria-label="Open screenshot: Business Report: $0 in December 2024 to $107,827.60 in November 2025"><img src="images/launch-business-report-2025.webp" alt="Business Report: $0 in December 2024 to $107,827.60 in November 2025" width="993" height="548" loading="lazy" decoding="async"><span class="proof-badge"><b>$1.14M</b> total sales</span><span class="zoom"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg> View full size</span></button><div class="thumbs"><button class="shot thumb" data-group="launch" data-index="1" aria-label="Open screenshot: Business Report: $1,137,212.41 total sales to date"><img src="images/launch-business-report-total.webp" alt="Business Report: $1,137,212.41 total sales to date" width="992" height="558" loading="lazy" decoding="async"></button><button class="shot thumb" data-group="launch" data-index="2" aria-label="Open screenshot: Amazon Ads, lifetime: $548,605.11 ad sales at 20.54% ACoS"><img src="images/launch-ads-lifetime.webp" alt="Amazon Ads, lifetime: $548,605.11 ad sales at 20.54% ACoS" width="1600" height="384" loading="lazy" decoding="async"></button><button class="shot thumb" data-group="launch" data-index="3" aria-label="Open screenshot: Amazon Ads, last 12 months: $364,950.44 ad sales at 21.13% ACoS"><img src="images/launch-ads-12-months.webp" alt="Amazon Ads, last 12 months: $364,950.44 ad sales at 21.13% ACoS" width="1600" height="385" loading="lazy" decoding="async"></button></div><p class="shot-count">4 screenshots · client details hidden</p></div>
+  <div class="case-body">
+    <p class="case-tag"><span>01</span>Brand launch · Amazon US</p>
+    <h3>From $0 to $1.14M in sales</h3>
+    <p class="case-meta">Dec 2024 – Nov 2026 <i></i> Role: Launch and account lead</p>
+    <ul class="badges"><li><b>$1.14M</b><span>total sales</span></li><li><b>$107.8K</b><span>best month</span></li><li><b>8,248</b><span>units sold</span></li><li><b>52%</b><span>organic sales</span></li><li><b>20.5%</b><span>ACoS</span></li><li><b>9.9%</b><span>TACoS</span></li></ul>
+    <div class="story">
+      <div><h4>Challenge</h4><p>A new private label brand with no sales, no reviews and no rank. Everything had to be built from the ground up.</p></div>
+      <div><h4>What I did</h4><ul class="did"><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Product, keyword and competitor research.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Listings built from scratch: titles, bullets, images and backend keywords.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Launch PPC to win the first sales and rank, then scaled the search terms that converted.</span></li></ul></div>
+      <div class="result"><h4>Result</h4><p>The brand reached $107.8K a month in 11 months. Total sales are $1.14M from 8,248 units: $626.6K in 2025 and $510.7K in 2026 so far. More than half of all sales come organically, and lifetime ads brought in $548.6K at 20.5% ACoS and 9.9% TACoS.</p></div>
+    </div>
+  </div>
+</article>
+
+<article class="case reveal" id="case-ppc">
+  <div class="case-media"><div class="gallery-data" data-group="ppc"><span hidden data-src="images/ppc-lifetime.webp" data-cap="Amazon Ads, lifetime: $3,094,658.45 ad sales, 19.15% ACoS, 177,633 orders"></span></div><button class="shot main" data-group="ppc" data-index="0" aria-label="Open screenshot: Amazon Ads, lifetime: $3,094,658.45 ad sales, 19.15% ACoS, 177,633 orders"><img src="images/ppc-lifetime.webp" alt="Amazon Ads, lifetime: $3,094,658.45 ad sales, 19.15% ACoS, 177,633 orders" width="1540" height="526" loading="lazy" decoding="async"><span class="proof-badge"><b>$3.09M</b> ad sales</span><span class="zoom"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg> View full size</span></button><p class="shot-count">1 screenshot · client details hidden</p></div>
+  <div class="case-body">
+    <p class="case-tag"><span>02</span>PPC management · Amazon US</p>
+    <h3>$3.09M in ad sales at 19.15% ACoS</h3>
+    <p class="case-meta">Jul 2021 – Jul 2025 <i></i> Role: PPC lead</p>
+    <ul class="badges"><li><b>$3.09M</b><span>ad sales</span></li><li><b>$584K</b><span>ad spend</span></li><li><b>19.15%</b><span>ACoS</span></li><li><b>5.3x</b><span>ROAS</span></li><li><b>177,633</b><span>orders</span></li></ul>
+    <div class="story">
+      <div><h4>Challenge</h4><p>The brand&#x27;s first month of ads ran at 43% ACoS. The goal was to grow ad sales without letting costs run away.</p></div>
+      <div><h4>What I did</h4><ul class="did"><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Campaign restructure across Sponsored Products, Brands and Display.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Search term harvesting and negative keywords.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Bid and placement optimization.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Budget scaling on winning campaigns, with weekly reporting.</span></li></ul></div>
+      <div class="result"><h4>Result</h4><p>$3.09M in ad sales from $584K spend, with 177,633 orders. ACoS came down from 43% in the first month to 14–18% since 2024, while monthly ad sales grew past $100K.</p></div>
+    </div>
+  </div>
+</article>
+
+<article class="case reveal" id="case-plateau">
+  <div class="case-media"><div class="gallery-data" data-group="plateau"><span hidden data-src="images/plateau-business-report.webp" data-cap="Business Report: monthly sales, December 2025 to November 2026"></span><span hidden data-src="images/plateau-ads-2026.webp" data-cap="Amazon Ads, 2026: $201,650.75 ad sales from $45,616.92 spend"></span><span hidden data-src="images/plateau-sales-october.webp" data-cap="Sales Snapshot, October 2026: $84,937.43"></span><span hidden data-src="images/plateau-sales-august.webp" data-cap="Sales Snapshot, August 2026: $60,956.74"></span><span hidden data-src="images/plateau-sales-march.webp" data-cap="Sales Snapshot, March 2026: $32,085.22"></span><span hidden data-src="images/plateau-ads-march.webp" data-cap="Amazon Ads, March 2026: $8,708.46 ad sales, 5.05 ROAS"></span><span hidden data-src="images/plateau-ads-october.webp" data-cap="Amazon Ads, October 2026: $51,083.05 ad sales, 4.65 ROAS"></span></div><button class="shot main" data-group="plateau" data-index="0" aria-label="Open screenshot: Business Report: monthly sales, December 2025 to November 2026"><img src="images/plateau-business-report.webp" alt="Business Report: monthly sales, December 2025 to November 2026" width="1000" height="657" loading="lazy" decoding="async"><span class="proof-badge"><b>$84.9K</b> in Oct 2026</span><span class="zoom"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg> View full size</span></button><div class="thumbs"><button class="shot thumb" data-group="plateau" data-index="1" aria-label="Open screenshot: Amazon Ads, 2026: $201,650.75 ad sales from $45,616.92 spend"><img src="images/plateau-ads-2026.webp" alt="Amazon Ads, 2026: $201,650.75 ad sales from $45,616.92 spend" width="1600" height="373" loading="lazy" decoding="async"></button><button class="shot thumb" data-group="plateau" data-index="2" aria-label="Open screenshot: Sales Snapshot, October 2026: $84,937.43"><img src="images/plateau-sales-october.webp" alt="Sales Snapshot, October 2026: $84,937.43" width="1074" height="238" loading="lazy" decoding="async"></button><button class="shot thumb" data-group="plateau" data-index="3" aria-label="Open screenshot: Sales Snapshot, August 2026: $60,956.74"><img src="images/plateau-sales-august.webp" alt="Sales Snapshot, August 2026: $60,956.74" width="1032" height="255" loading="lazy" decoding="async"></button><button class="shot thumb" data-group="plateau" data-index="4" aria-label="Open screenshot: Sales Snapshot, March 2026: $32,085.22"><img src="images/plateau-sales-march.webp" alt="Sales Snapshot, March 2026: $32,085.22" width="1048" height="233" loading="lazy" decoding="async"></button><button class="shot thumb" data-group="plateau" data-index="5" aria-label="Open screenshot: Amazon Ads, March 2026: $8,708.46 ad sales, 5.05 ROAS"><img src="images/plateau-ads-march.webp" alt="Amazon Ads, March 2026: $8,708.46 ad sales, 5.05 ROAS" width="1600" height="385" loading="lazy" decoding="async"></button><button class="shot thumb" data-group="plateau" data-index="6" aria-label="Open screenshot: Amazon Ads, October 2026: $51,083.05 ad sales, 4.65 ROAS"><img src="images/plateau-ads-october.webp" alt="Amazon Ads, October 2026: $51,083.05 ad sales, 4.65 ROAS" width="1600" height="386" loading="lazy" decoding="async"></button></div><p class="shot-count">7 screenshots · client details hidden</p></div>
+  <div class="case-body">
+    <p class="case-tag"><span>03</span>Breaking a plateau · High-ticket brand</p>
+    <h3>From $25K to $84.9K a month</h3>
+    <p class="case-meta">Jan – Oct 2026 <i></i> Role: PPC and account manager</p>
+    <ul class="badges"><li><b>3.4x</b><span>monthly sales</span></li><li><b>$84.9K</b><span>best month</span></li><li><b>$51.1K</b><span>monthly ad sales, up from $8.7K</span></li><li><b>~22%</b><span>ACoS</span></li><li><b>3.5+</b><span>ROAS every month</span></li></ul>
+    <div class="story">
+      <div><h4>Challenge</h4><p>A high-ticket brand stuck between $25K and $38K a month, with very small ad budgets.</p></div>
+      <div><h4>What I did</h4><ul class="did"><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Scaled the ad budget step by step, only on campaigns that stayed profitable.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Added budget only where ROAS stayed above 3.5.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Agreed every budget step with the client before making it.</span></li></ul></div>
+      <div class="result"><h4>Result</h4><p>Monthly sales grew from $25K in January to $84.9K in October (3.4x). Monthly ad sales went from $8.7K to $51.1K at about 22% ACoS, and 2026 ads brought in $201.7K from $45.6K spend.</p></div>
+    </div>
+  </div>
+</article>
+
+<article class="case reveal" id="case-growth">
+  <div class="case-media"><div class="gallery-data" data-group="growth"><span hidden data-src="images/growth-business-report.webp" data-cap="Business Report: monthly sales, December 2025 to November 2026"></span><span hidden data-src="images/growth-sales-january.webp" data-cap="Sales Snapshot, January 2026: $5,659.61"></span><span hidden data-src="images/growth-sales-march.webp" data-cap="Sales Snapshot, March 2026: $66,530.37"></span></div><button class="shot main" data-group="growth" data-index="0" aria-label="Open screenshot: Business Report: monthly sales, December 2025 to November 2026"><img src="images/growth-business-report.webp" alt="Business Report: monthly sales, December 2025 to November 2026" width="1004" height="631" loading="lazy" decoding="async"><span class="proof-badge"><b>$66.5K</b> in Mar 2026</span><span class="zoom"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg> View full size</span></button><div class="thumbs"><button class="shot thumb" data-group="growth" data-index="1" aria-label="Open screenshot: Sales Snapshot, January 2026: $5,659.61"><img src="images/growth-sales-january.webp" alt="Sales Snapshot, January 2026: $5,659.61" width="1052" height="241" loading="lazy" decoding="async"></button><button class="shot thumb" data-group="growth" data-index="2" aria-label="Open screenshot: Sales Snapshot, March 2026: $66,530.37"><img src="images/growth-sales-march.webp" alt="Sales Snapshot, March 2026: $66,530.37" width="1079" height="239" loading="lazy" decoding="async"></button></div><p class="shot-count">3 screenshots · client details hidden</p></div>
+  <div class="case-body">
+    <p class="case-tag"><span>04</span>Listing, SEO &amp; PPC · Premium product, ~$180</p>
+    <h3>From $5.7K to $66.5K a month in 60 days</h3>
+    <p class="case-meta">Dec 2025 – Oct 2026 <i></i> Role: Account manager: catalog, SEO and PPC</p>
+    <ul class="badges"><li><b>11.8x</b><span>growth in 60 days</span></li><li><b>$497K</b><span>total sales</span></li><li><b>2,752</b><span>units sold</span></li><li><b>9 of 9</b><span>months above $42K</span></li><li><b>$195</b><span>avg. order, up from $145</span></li></ul>
+    <div class="story">
+      <div><h4>Challenge</h4><p>A single premium product, around $180, that was live but selling about one unit a day.</p></div>
+      <div><h4>What I did</h4><ul class="did"><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Built the complete product catalog.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Optimized the listing with keyword-focused SEO.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Launched and managed the PPC campaigns.</span></li></ul></div>
+      <div class="result"><h4>Result</h4><p>Sales jumped to $43.3K in February and $66.5K in March, 11.8x January. The average order rose from $145 to $195, so the growth did not come from discounting. Every month since February has stayed above $42K.</p></div>
+    </div>
+  </div>
+</article>
+
+<article class="case reveal" id="case-q4">
+  <div class="case-media"><div class="gallery-data" data-group="q4"><span hidden data-src="images/q4-sales-dashboard.webp" data-cap="Sales Dashboard: $1,169,113.20 year to date, compared with last year"></span><span hidden data-src="images/q4-ads-2025.webp" data-cap="Amazon Ads, 2025: $822,584.95 ad sales, 2.76 ROAS, 74,181 orders"></span></div><button class="shot main" data-group="q4" data-index="0" aria-label="Open screenshot: Sales Dashboard: $1,169,113.20 year to date, compared with last year"><img src="images/q4-sales-dashboard.webp" alt="Sales Dashboard: $1,169,113.20 year to date, compared with last year" width="1266" height="573" loading="lazy" decoding="async"><span class="proof-badge"><b>$1.17M</b> 2025 sales to Dec 14</span><span class="zoom"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg> View full size</span></button><div class="thumbs"><button class="shot thumb" data-group="q4" data-index="1" aria-label="Open screenshot: Amazon Ads, 2025: $822,584.95 ad sales, 2.76 ROAS, 74,181 orders"><img src="images/q4-ads-2025.webp" alt="Amazon Ads, 2025: $822,584.95 ad sales, 2.76 ROAS, 74,181 orders" width="1280" height="380" loading="lazy" decoding="async"></button></div><p class="shot-count">2 screenshots · client details hidden</p></div>
+  <div class="case-body">
+    <p class="case-tag"><span>05</span>Peak season · FBA brand</p>
+    <h3>Q4 sales 3x last year</h3>
+    <p class="case-meta">Oct 1 – Dec 14, 2025 <i></i> Role: PPC and account manager</p>
+    <ul class="badges"><li><b>~$289K</b><span>Q4 sales</span></li><li><b>3x</b><span>Q4 2024</span></li><li><b>4.3x</b><span>Oct and Nov units</span></li><li><b>$1.17M</b><span>2025 sales by mid-Dec</span></li></ul>
+    <div class="story">
+      <div><h4>Challenge</h4><p>Sales faded through the second half of 2024, and Q4 2024 brought in only about $94K. The goal: Scale through peak season, beat last year and keep ads profitable.</p></div>
+      <div><h4>What I did</h4><ul class="did"><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Took over the Amazon PPC and day-to-day account work from October 1 through the holiday peak.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Scaled budgets on the best sellers ahead of Black Friday and Cyber Monday, and pulled spend from products that weren't converting.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Reviewed search terms every week, adding negatives and moving winners into exact match to keep ads profitable as spend grew.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Watched stock levels with the client so the best sellers stayed in stock through the busiest weeks.</span></li></ul></div>
+      <div class="result"><h4>Result</h4><p>About $289K in Q4 sales by December 14, 3x the whole of Q4 2024. October and November units were up 4.3x year over year, and 2025 sales passed $1.17M by mid-December, against $1.07M in all of 2024.</p></div>
+    </div>
+  </div>
+</article>
+
+<article class="case reveal" id="case-home-kitchen">
+  <div class="case-media"><div class="gallery-data" data-group="home-kitchen"><span hidden data-src="images/hk-ads.webp" data-cap="Amazon Ads: $108,482.44 ad sales, 15.29% ACoS, 6.54 ROAS"></span><span hidden data-src="images/hk-sales-dashboard.webp" data-cap="Sales Dashboard: November sales $275K, up 286% year over year"></span></div><button class="shot main" data-group="home-kitchen" data-index="0" aria-label="Open screenshot: Amazon Ads: $108,482.44 ad sales, 15.29% ACoS, 6.54 ROAS"><img src="images/hk-ads.webp" alt="Amazon Ads: $108,482.44 ad sales, 15.29% ACoS, 6.54 ROAS" width="1330" height="402" loading="lazy" decoding="async"><span class="proof-badge"><b>6.54</b> ROAS</span><span class="zoom"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg> View full size</span></button><div class="thumbs"><button class="shot thumb" data-group="home-kitchen" data-index="1" aria-label="Open screenshot: Sales Dashboard: November sales $275K, up 286% year over year"><img src="images/hk-sales-dashboard.webp" alt="Sales Dashboard: November sales $275K, up 286% year over year" width="1589" height="352" loading="lazy" decoding="async"></button></div><p class="shot-count">2 screenshots · client details hidden</p></div>
+  <div class="case-body">
+    <p class="case-tag"><span>06</span>PPC management · Home &amp; Kitchen</p>
+    <h3>6.54 ROAS on a high-ticket brand</h3>
+    <p class="case-meta">Nov 27 – Dec 27, 2025 <i></i> Role: PPC specialist</p>
+    <ul class="badges"><li><b>6.54</b><span>ROAS</span></li><li><b>15.29%</b><span>ACoS</span></li><li><b>$108.5K</b><span>ad sales</span></li><li><b>$16.6K</b><span>ad spend</span></li><li><b>+286%</b><span>Nov sales YoY</span></li></ul>
+    <div class="story">
+      <div><h4>Challenge</h4><p>A high-ticket Home &amp; Kitchen brand with an average order around $740, where clicks get expensive fast. The goal: Grow sales without hurting profit.</p></div>
+      <div><h4>What I did</h4><ul class="did"><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Moved winning search terms into exact-match scaling campaigns.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Cut low-intent spend.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Set bids by conversion rate.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Used PPC to lift organic rank.</span></li></ul></div>
+      <div class="result"><h4>Result</h4><p>$108.5K in ad sales from $16.6K spend in 30 days. November sales reached $275K, up 286% year over year.</p></div>
+    </div>
+  </div>
+</article>
+
+<article class="case reveal" id="case-catalog">
+  <div class="case-media"><div class="gallery-data" data-group="catalog"><span hidden data-src="images/catalog-manage-products.webp" data-cap="Manage Products: 25,584 SKUs in variation families"></span><span hidden data-src="images/catalog-flat-file-1.webp" data-cap="Flat file: parent and child rows by width and ring size"></span><span hidden data-src="images/catalog-flat-file-2.webp" data-cap="Flat file: another product line, same structure"></span><span hidden data-src="images/catalog-upload-log.webp" data-cap="Upload log: every flat file accepted"></span></div><button class="shot main" data-group="catalog" data-index="0" aria-label="Open screenshot: Manage Products: 25,584 SKUs in variation families"><img src="images/catalog-manage-products.webp" alt="Manage Products: 25,584 SKUs in variation families" width="1600" height="702" loading="lazy" decoding="async"><span class="proof-badge"><b>25,584</b> SKUs</span><span class="zoom"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg> View full size</span></button><div class="thumbs"><button class="shot thumb" data-group="catalog" data-index="1" aria-label="Open screenshot: Flat file: parent and child rows by width and ring size"><img src="images/catalog-flat-file-1.webp" alt="Flat file: parent and child rows by width and ring size" width="1426" height="725" loading="lazy" decoding="async"></button><button class="shot thumb" data-group="catalog" data-index="2" aria-label="Open screenshot: Flat file: another product line, same structure"><img src="images/catalog-flat-file-2.webp" alt="Flat file: another product line, same structure" width="1600" height="685" loading="lazy" decoding="async"></button><button class="shot thumb" data-group="catalog" data-index="3" aria-label="Open screenshot: Upload log: every flat file accepted"><img src="images/catalog-upload-log.webp" alt="Upload log: every flat file accepted" width="1260" height="878" loading="lazy" decoding="async"></button></div><p class="shot-count">4 screenshots · client details hidden</p></div>
+  <div class="case-body">
+    <p class="case-tag"><span>07</span>Catalog &amp; flat files · Jewelry brand</p>
+    <h3>25,500+ SKUs managed with flat files</h3>
+    <p class="case-meta">2026 <i></i> Role: Catalog and flat file lead</p>
+    <ul class="badges"><li><b>25,500+</b><span>SKUs</span></li><li><b>885</b><span>variation families</span></li><li><b>13–21</b><span>sizes per style</span></li><li><b>100%</b><span>uploads accepted</span></li></ul>
+    <div class="story">
+      <div><h4>Challenge</h4><p>A jewelry brand with thousands of ring styles, each sold in several widths and up to 21 sizes. Every style needs a parent listing and a child for each size, far too many to build one by one.</p></div>
+      <div><h4>What I did</h4><ul class="did"><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Built Amazon flat files for every product line.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Set up 885 variation families by width and ring size, and kept reviews in place during variation merges.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Filled product type, browse path and GTIN exemptions in bulk.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Uploaded in bulk and fixed errors until every record was accepted.</span></li></ul></div>
+      <div class="result"><h4>Result</h4><p>25,500+ SKUs live in clean variation families, 98% of them with no listing issues, with ongoing updates as new styles come in.</p></div>
+    </div>
+  </div>
+</article>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="rv-head reveal">
+      <div><p class="kicker">Client reviews</p>
+      <h2>16 reviews. <em>All five stars.</em></h2>
+      <p class="rv-sub">Real reviews from Amazon sellers I've worked with, shown exactly as they appear on Fiverr.</p></div>
+      <div class="rv-summary">
+        <div class="rv-score"><b>5.0</b><span class="stars" style="--r:5" aria-hidden="true">★★★★★</span></div>
+        <ul>
+          <li><b>16</b> verified reviews on Fiverr</li>
+          <li><b>US, UK</b> and Canada</li>
+          <li><b>PPC, listings,</b> launches and account work</li>
+        </ul>
+      </div>
+    </div>
+    <div class="rv-grid" id="rvGrid">
+      <figure class="rv-card reveal"><img src="images/reviews/scentbox1.webp" alt="5-star review from scentbox1 on Fiverr" width="706" height="363" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal"><img src="images/reviews/lisalovet.webp" alt="5-star review from lisalovet on Fiverr" width="706" height="267" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal"><img src="images/reviews/stanstark879.webp" alt="5-star review from stanstark879 on Fiverr" width="706" height="243" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal"><img src="images/reviews/marawhitford.webp" alt="5-star review from marawhitford on Fiverr" width="706" height="342" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal"><img src="images/reviews/louisdelpozo.webp" alt="5-star review from louisdelpozo on Fiverr" width="706" height="318" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal"><img src="images/reviews/septritol.webp" alt="5-star review from septritol on Fiverr" width="706" height="267" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal rv-more"><img src="images/reviews/tiner_cook.webp" alt="5-star review from tiner_cook on Fiverr" width="706" height="291" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal rv-more"><img src="images/reviews/fosterlangley.webp" alt="5-star review from fosterlangley on Fiverr" width="706" height="267" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal rv-more"><img src="images/reviews/stevenhaydjn.webp" alt="5-star review from stevenhaydjn on Fiverr" width="706" height="267" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal rv-more"><img src="images/reviews/nova_stellling.webp" alt="5-star review from nova_stellling on Fiverr" width="706" height="267" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal rv-more"><img src="images/reviews/cillian_draxe.webp" alt="5-star review from cillian_draxe on Fiverr" width="706" height="315" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal rv-more"><img src="images/reviews/elowenn_frost.webp" alt="5-star review from elowenn_frost on Fiverr" width="706" height="267" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal rv-more"><img src="images/reviews/lopikopt.webp" alt="5-star review from lopikopt on Fiverr" width="706" height="243" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal rv-more"><img src="images/reviews/nicoleash9.webp" alt="5-star review from nicoleash9 on Fiverr" width="706" height="267" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal rv-more"><img src="images/reviews/codysalesmarket.webp" alt="5-star review from codysalesmarket on Fiverr" width="706" height="267" loading="lazy" decoding="async"></figure>
+      <figure class="rv-card reveal rv-more"><img src="images/reviews/adrianasleson.webp" alt="5-star review from adrianasleson on Fiverr" width="706" height="219" loading="lazy" decoding="async"></figure>
+    </div>
+    <div class="rv-actions"><button class="btn rv-btn" id="rvMore" type="button" aria-expanded="false" aria-controls="rvGrid">Show all 16 reviews</button></div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">Services</p>
+      <h2>Everything your Amazon account needs</h2>
+      <p>Hire me for one piece or the whole account.</p>
+    </div>
+    <div class="svcs">
+<div class="svc reveal"><span class="svc-ic"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><h3>Amazon PPC management</h3><p>Sponsored Products, Brands and Display, built around your margins and TACoS.</p></div>
+<div class="svc reveal"><span class="svc-ic"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><h3>Seller Central account management</h3><p>Day-to-day account work, from pricing and cases to monthly reports.</p></div>
+<div class="svc reveal"><span class="svc-ic"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><h3>Listing optimization and SEO</h3><p>Titles, bullets and backend keywords that rank and convert.</p></div>
+<div class="svc reveal"><span class="svc-ic"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><h3>Product launches</h3><p>Research, listings and launch ads that get new products selling and ranking.</p></div>
+<div class="svc reveal"><span class="svc-ic"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg></span><h3>A+ Content and Brand Store</h3><p>Brand content that builds trust and lifts conversion.</p></div>
+<div class="svc reveal"><span class="svc-ic"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/></svg></span><h3>Catalog, flat files and variations</h3><p>Bulk uploads, parent-child variations and GTIN exemptions at scale.</p></div>
+<div class="svc reveal"><span class="svc-ic"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 20 6v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/><path d="m8.5 12 2.5 2.5 4.5-4.5"/></svg></span><h3>Account health and reinstatements</h3><p>Policy warnings, appeals and Plans of Action, handled.</p></div>
+<div class="svc reveal"><span class="svc-ic"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 8-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/></svg></span><h3>Inventory and FBA planning</h3><p>Restock plans that keep best sellers in stock through Prime Day and Q4.</p></div>
+    </div>
+    <div class="audit reveal">
+      <div>
+        <h3>Free listing and PPC audit. <em>Send me your ASIN.</em></h3>
+        <p>I'll go through your listing and ad account and tell you what I would fix first. No cost and no commitment.</p>
+      </div>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://wa.me/923410108459?text=Hi%20Muneeb%2C%20I%20found%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20my%20Amazon%20account." target="_blank" rel="noopener"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.7A8 8 0 1 1 21 12z"/></svg> Get my free audit</a>
+        <a class="btn btn-ghost" href="https://www.upwork.com/freelancers/muneebb14" target="_blank" rel="noopener">Message on Upwork</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="soft" id="process">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">How I work</p>
+      <h2>A simple process you can follow</h2>
+      <p>You always know what I'm working on and why.</p>
+    </div>
+    <ol class="steps">
+<li class="reveal"><span class="num">1</span><h3>Audit</h3><p>I go through your listings, ads and account health to find what is costing you sales.</p></li>
+<li class="reveal"><span class="num">2</span><h3>Plan</h3><p>You get a clear plan with priorities, targets and budgets tied to your margins.</p></li>
+<li class="reveal"><span class="num">3</span><h3>Execute</h3><p>I do the work: campaigns, listings, catalog and fixes, week by week.</p></li>
+<li class="reveal"><span class="num">4</span><h3>Report</h3><p>Weekly updates and a monthly report: What changed, why, and what comes next.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="kicker">About me</p>
+      <h2>Hi, I'm Muneeb</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I've spent 5+ years running private label brands on Amazon US, UK and EU. I treat PPC as a profit tool, not a cost, so every campaign ties back to margin, TACoS and organic rank.</p>
+        <p>Alongside ads I run the full Seller Central side, from listings and catalog to inventory and account health. Since 2024 I've also led teams of Amazon specialists working directly with brand owners, and I work with Walmart, TikTok Shop and Shopify too.</p>
+        <p>I'm based in Jhelum, Pakistan, and work remotely with brands worldwide. I'm open to full-time remote roles and freelance projects.</p>
+        <h3>Experience</h3>
+        <ul class="timeline">
+<li><span class="when">2025 – Present</span><h4>Amazon Brand Manager</h4><p class="org">Zipbilly Enterprise</p><p>Own the Amazon growth plan for a portfolio of private label brands: launches, weekly sales, profit and TACoS reviews, FBA planning for Prime Day and Q4, and account health.</p></li>
+<li><span class="when">2024 – 2025</span><h4>Amazon Brand Manager &amp; Team Lead</h4><p class="org">Eclete</p><p>Led a team of PPC and listing specialists across client brands, acted as the main client contact, built SOPs for launches, listings and ad audits, and coached new team members.</p></li>
+<li><span class="when">2023 – 2024</span><h4>Amazon Account Manager</h4><p class="org">Launch n Ads</p><p>Ran Seller Central day to day for multiple clients: listings, A+ Content, Brand Stores, PPC, inventory, reimbursements and monthly reports.</p></li>
+<li><span class="when">2021 – 2023</span><h4>Amazon PPC Specialist</h4><p class="org">Brainsouls</p><p>Joined as a PPC Intern and was promoted after 3 months. Managed SP, SB and SD campaigns, search term harvesting and bulk files.</p></li>
+        </ul>
+      </div>
+      <div class="side reveal">
+        <figure class="about-photo"><img src="images/muneeb-bukhari.jpg" alt="Muneeb Bukhari, Amazon Brand Manager" width="900" height="1125" loading="lazy" decoding="async"><figcaption>Muneeb Bukhari · Jhelum, Pakistan</figcaption></figure>
+        <h3>Tools I use every day</h3>
+        <ul class="chips"><li>Seller Central</li><li>Amazon Ads Console</li><li>Helium 10</li><li>Jungle Scout</li><li>Data Dive</li><li>Sellerboard</li><li>Brand Analytics</li><li>Search Query Performance</li><li>Excel</li><li>Google Sheets</li></ul>
+        <h3>Certifications and education</h3>
+        <div class="facts">
+          <div class="fact"><b>Sponsored Ads Advanced</b><span>Amazon Ads Academy</span></div>
+          <div class="fact"><b>Campaign Planning</b><span>Amazon Ads Academy</span></div>
+          <div class="fact"><b>BS Information Technology</b><span>University of Education, Lahore, 2024</span></div>
+          <div class="fact"><b>IELTS Band 6.5</b><span>English: Fluent · Urdu: Native</span></div>
+        </div>
+        <h3>What I stand for</h3>
+        <ul class="values">
+<li><b>Ethics</b><span>Honesty is the key to success.</span></li>
+<li><b>Transparency</b><span>Clear and open communication.</span></li>
+<li><b>Responsibility</b><span>I treat your business as my own.</span></li>
+<li><b>Professionalism</b><span>On time, organized and easy to work with.</span></li>
+<li><b>Teamwork</b><span>I work alongside you and your team, not around you.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <img class="contact-avatar" src="images/muneeb-face.jpg" alt="Muneeb Bukhari" width="92" height="92" loading="lazy" decoding="async">
+    <p class="kicker" style="color:var(--accent)">Contact</p>
+    <h2 style="margin-top:12px">Want results <em>like these?</em></h2>
+    <p class="sub">Send me your ASIN and your goal, and I'll show you where the growth is.</p>
+    <div class="contact-btns">
+      <a class="btn btn-primary" href="https://www.upwork.com/freelancers/muneebb14" target="_blank" rel="noopener">Hire me on Upwork <svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a class="btn btn-ghost" href="https://wa.me/923410108459?text=Hi%20Muneeb%2C%20I%20found%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20my%20Amazon%20account." target="_blank" rel="noopener"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.7A8 8 0 1 1 21 12z"/></svg> Message on WhatsApp</a>
+    </div>
+    <div class="contact-list">
+      <a href="https://www.upwork.com/freelancers/muneebb14" target="_blank" rel="noopener"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg><span><small>Upwork</small><b>muneebb14</b></span></a>
+      <a href="https://wa.me/923410108459?text=Hi%20Muneeb%2C%20I%20found%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20my%20Amazon%20account." target="_blank" rel="noopener"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.7A8 8 0 1 1 21 12z"/></svg><span><small>WhatsApp</small><b>+92 341 0108459</b></span></a>
+      <a href="mailto:muneebbukhari040@gmail.com?subject=Amazon%20account%20enquiry"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>Email</small><b>muneebbukhari040@gmail.com</b></span></a>
+      <a href="https://www.linkedin.com/in/muneeb-bukhari-ppc" target="_blank" rel="noopener"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><span><small>LinkedIn</small><b>muneeb-bukhari-ppc</b></span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© <span id="year">2026</span> Muneeb Bukhari · Amazon Brand Manager, PPC & Account Management</p>
+    <nav aria-label="Footer">
+      <a href="#results">Results</a><a href="#cases">Case Studies</a><a href="#reviews">Reviews</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close">×</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous screenshot">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next screenshot">›</button>
+</div>
+
+<script>
+(function(){
+  var doc=document.documentElement; doc.classList.add('js');
+  document.getElementById('year').textContent=new Date().getFullYear();
+
+  /* mobile menu */
+  var nav=document.getElementById('nav'), menuBtn=document.getElementById('menuBtn');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open'); menuBtn.setAttribute('aria-expanded',open);
+    menuBtn.setAttribute('aria-label',open?'Close menu':'Open menu');
+  });
+  document.querySelectorAll('#navLinks a').forEach(function(a){a.addEventListener('click',function(){
+    nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false');
+  });});
+
+  /* reveal on scroll + count-up */
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function countUp(el){
+    var to=parseFloat(el.dataset.to), dec=+el.dataset.dec, pre=el.dataset.pre, suf=el.dataset.suf, t0=null, dur=1400;
+    function fmt(v){return pre+v.toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})+suf;}
+    if(reduce){el.textContent=fmt(to);return;}
+    function step(ts){ if(!t0)t0=ts; var p=Math.min((ts-t0)/dur,1), k=1-Math.pow(1-p,3);
+      el.textContent=fmt(to*k); if(p<1)requestAnimationFrame(step); else el.textContent=fmt(to); }
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){entries.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('in'); io.unobserve(en.target);}
+    });},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+    var so=new IntersectionObserver(function(entries){entries.forEach(function(en){
+      if(en.isIntersecting){countUp(en.target); so.unobserve(en.target);}
+    });},{threshold:.5});
+    document.querySelectorAll('.count').forEach(function(el){so.observe(el);});
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+
+  /* lightbox */
+  var lb=document.getElementById('lb'), img=document.getElementById('lbImg'), cap=document.getElementById('lbCap'),
+      items=[], idx=0, lastFocus=null;
+  function groupItems(group){
+    var box=document.querySelector('.gallery-data[data-group="'+group+'"]');
+    return Array.prototype.map.call(box.children,function(s){return {src:s.dataset.src,cap:s.dataset.cap};});
+  }
+  function show(i){
+    idx=(i+items.length)%items.length; img.src=items[idx].src; img.alt=items[idx].cap;
+    cap.innerHTML=''; cap.appendChild(document.createTextNode(items[idx].cap));
+    var s=document.createElement('small'); s.textContent=(idx+1)+' of '+items.length; cap.appendChild(s);
+    var multi=items.length>1; document.getElementById('lbPrev').hidden=!multi; document.getElementById('lbNext').hidden=!multi;
+  }
+  function open(group,i){
+    items=groupItems(group);
+    lastFocus=document.activeElement; show(i); lb.classList.add('open'); document.body.classList.add('lock');
+    document.getElementById('lbClose').focus();
+  }
+  function close(){lb.classList.remove('open'); document.body.classList.remove('lock'); img.src=''; if(lastFocus)lastFocus.focus();}
+  document.querySelectorAll('.shot').forEach(function(b){b.addEventListener('click',function(){open(b.dataset.group,+b.dataset.index);});});
+  document.getElementById('lbClose').addEventListener('click',close);
+  document.getElementById('lbPrev').addEventListener('click',function(){show(idx-1);});
+  document.getElementById('lbNext').addEventListener('click',function(){show(idx+1);});
+  lb.addEventListener('click',function(ev){if(ev.target===lb)close();});
+  document.addEventListener('keydown',function(ev){
+    if(!lb.classList.contains('open'))return;
+    if(ev.key==='Escape')close(); if(ev.key==='ArrowLeft')show(idx-1); if(ev.key==='ArrowRight')show(idx+1);
+  });
+  var tx=null;
+  lb.addEventListener('touchstart',function(ev){tx=ev.touches[0].clientX;},{passive:true});
+  lb.addEventListener('touchend',function(ev){ if(tx===null)return; var dx=ev.changedTouches[0].clientX-tx;
+    if(Math.abs(dx)>50)show(idx+(dx<0?1:-1)); tx=null; });
+})();
+</script>
+<script>(function(){var b=document.getElementById('rvMore'),q=document.getElementById('rvGrid');if(!b||!q)return;b.addEventListener('click',function(){var o=q.classList.toggle('all');b.setAttribute('aria-expanded',o);b.textContent=o?'Show fewer reviews':'Show all 16 reviews';q.querySelectorAll('.rv-more').forEach(function(e){e.classList.add('in')});if(!o)document.getElementById('reviews').scrollIntoView({behavior:'smooth'});});})();</script>
+</body>
+</html>

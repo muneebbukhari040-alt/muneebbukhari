@@ -1,0 +1,37 @@
+PUT YOUR PORTFOLIO ONLINE FOR FREE (VERCEL)
+===========================================
+
+You need: this folder (index.html + the images folder), a free GitHub account and a free Vercel account.
+Use Chrome or Edge on a computer.
+
+STEP 1: Put the files on GitHub
+1. Go to github.com and sign up (free).
+2. Click the "+" at the top right, then "New repository".
+3. Repository name: muneebbukhari   Keep it "Public". Click "Create repository".
+4. On the next page, click the link "uploading an existing file".
+5. Drag these into the page at the same time: the file index.html and the folder images.
+   (Drag the folders themselves, not the files inside them. GitHub keeps the folders.)
+6. Wait until every file has uploaded, then click the green "Commit changes" button.
+
+STEP 2: Publish it with Vercel
+1. Go to vercel.com and click "Sign Up". Choose "Continue with GitHub" and allow access.
+2. Click "Add New...", then "Project".
+3. Find "muneebbukhari" in the list and click "Import".
+4. Leave every setting as it is and click "Deploy".
+5. After about a minute you get a link like https://muneebbukhari.vercel.app. That is your live site.
+
+STEP 3: Check your web address for link previews
+The site is already set up for https://muneebbukhari.vercel.app
+If Vercel gives you a different address:
+1. On GitHub, open index.html and click the pencil icon.
+2. Near the top, inside the block marked "SITE_URL", replace https://muneebbukhari.vercel.app
+   in the 4 lines with your address (no slash at the end). Click "Commit changes".
+Vercel updates the site by itself. Previews on WhatsApp and LinkedIn then show your photo and title.
+
+HOW TO UPDATE THE SITE LATER
+Change a file on GitHub (pencil icon to edit, or "Add file" > "Upload files" to replace a picture).
+Vercel updates the live site by itself within a minute.
+
+CHANGE THE ACCENT COLOR
+Open index.html and find the line that starts with  --accent:#FF9900
+To switch to blue, change it to:  --accent:#2563EB; --accent-ink:#1D4ED8; --accent-soft:#E7EEFD;
