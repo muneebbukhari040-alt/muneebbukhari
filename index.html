@@ -100,9 +100,9 @@ ul,ol{list-style:none}
 .photo img{position:relative;border-radius:24px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;box-shadow:0 30px 60px rgba(0,0,0,.35)}
 .photo .chip{position:absolute;background:#fff;color:var(--ink);border-radius:14px;padding:11px 15px;box-shadow:0 14px 34px rgba(0,0,0,.25);font-size:13px;line-height:1.35}
 .photo .chip b{display:block;font-size:14px}
-.chip-open{left:-26px;bottom:44px;display:flex;align-items:center;gap:10px}
+.chip-open{left:-26px;bottom:64px;display:flex;align-items:center;gap:10px}
 .chip-open i{width:10px;height:10px;border-radius:50%;background:var(--good);box-shadow:0 0 0 4px rgba(22,163,74,.18)}
-.chip-cert{right:-22px;top:34px}
+.chip-cert{right:-22px;bottom:-20px}
 .chip-cert small{color:var(--muted)}
 .stats{display:grid;grid-template-columns:repeat(5,1fr);margin-top:60px;border-top:1px solid rgba(255,255,255,.1)}
 .stats li{padding:26px 18px 0 0}
@@ -334,6 +334,8 @@ body.lock{overflow:hidden}
 @media (max-width:980px){.arch{grid-template-columns:1fr}.arrow{justify-content:center;transform:rotate(90deg)}.fw-cols{grid-template-columns:1fr}.audit-checks{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.audit-checks{grid-template-columns:1fr}}
 
+@media (max-width:860px){.chip-cert{right:-8px;bottom:-18px}.chip-open{left:-8px;bottom:58px}}
+@media (max-width:600px){.case-meta{display:flex;flex-direction:column;gap:2px}.case-meta i{display:none}.stats li:last-child{grid-column:1/-1}}
 /* reveal (only when JS runs) */
 .js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .js .reveal.in{opacity:1;transform:none}
@@ -434,11 +436,11 @@ body.lock{overflow:hidden}
       </div>
     </div>
     <ul class="stats" aria-label="Highlights">
-<li><b class="count" data-to="4.7" data-dec="1" data-pre="$" data-suf="M+">$4.7M+</b><span>ad sales managed</span></li>
-<li><b class="count" data-to="1.1" data-dec="1" data-pre="$" data-suf="M+">$1.1M+</b><span>brand launched from zero</span></li>
-<li><b class="count" data-to="3.4" data-dec="1" data-pre="" data-suf="x">3.4x</b><span>sales growth in 2026</span></li>
+<li><b class="count" data-to="4.7" data-dec="1" data-pre="$" data-suf="M+">$4.7M+</b><span>Ad sales managed</span></li>
+<li><b class="count" data-to="1.1" data-dec="1" data-pre="$" data-suf="M+">$1.1M+</b><span>Brand launched from zero</span></li>
+<li><b class="count" data-to="3.4" data-dec="1" data-pre="" data-suf="x">3.4x</b><span>Sales growth in 2026</span></li>
 <li><b class="count" data-to="25500" data-dec="0" data-pre="" data-suf="+">25,500+</b><span>SKUs managed</span></li>
-<li><b class="count" data-to="5" data-dec="0" data-pre="" data-suf="+">5+</b><span>years on Amazon</span></li>
+<li><b class="count" data-to="5" data-dec="0" data-pre="" data-suf="+">5+</b><span>Years on Amazon</span></li>
     </ul>
   </div>
 </section>
@@ -472,7 +474,7 @@ body.lock{overflow:hidden}
     <p class="case-tag"><span>01</span>Brand launch · Amazon US</p>
     <h3>From $0 to $1.1M+ in sales</h3>
     <p class="case-meta">Dec 2024 – Nov 2026 <i></i> Role: Launch and account lead</p>
-    <ul class="badges"><li><b>$1.1M+</b><span>total sales</span></li><li><b>$100K+</b><span>best month</span></li><li><b>8,000+</b><span>units sold</span></li><li><b>52%</b><span>organic sales</span></li><li><b>~20%</b><span>ACoS</span></li><li><b>&lt;10%</b><span>TACoS</span></li></ul>
+    <ul class="badges"><li><b>$1.1M+</b><span>Total sales</span></li><li><b>$100K+</b><span>Best month</span></li><li><b>8,000+</b><span>Units sold</span></li><li><b>52%</b><span>Organic sales</span></li><li><b>~20%</b><span>ACoS</span></li><li><b>&lt;10%</b><span>TACoS</span></li></ul>
     <div class="story">
       <div><h4>Challenge</h4><p>A new private label brand with no sales, no reviews and no rank. Everything had to be built from the ground up.</p></div>
       <div><h4>What I did</h4><ul class="did"><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Product, keyword and competitor research.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Listings built from scratch: titles, bullets, images and backend keywords.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Launch PPC to win the first sales and rank, then scaled the search terms that converted.</span></li></ul></div>
@@ -488,7 +490,7 @@ body.lock{overflow:hidden}
     <p class="case-tag"><span>02</span>PPC management · Amazon US</p>
     <h3>$3M+ in ad sales at about 19% ACoS</h3>
     <p class="case-meta">Jul 2021 – Jul 2025 <i></i> Role: PPC lead</p>
-    <ul class="badges"><li><b>$3M+</b><span>ad sales</span></li><li><b>~$580K</b><span>ad spend</span></li><li><b>~19%</b><span>ACoS</span></li><li><b>5.3x</b><span>ROAS</span></li><li><b>175K+</b><span>orders</span></li></ul>
+    <ul class="badges"><li><b>$3M+</b><span>Ad sales</span></li><li><b>~$580K</b><span>Ad spend</span></li><li><b>~19%</b><span>ACoS</span></li><li><b>5.3x</b><span>ROAS</span></li><li><b>175K+</b><span>Orders</span></li></ul>
     <div class="story">
       <div><h4>Challenge</h4><p>The brand&#x27;s first month of ads ran at 43% ACoS. The goal was to grow ad sales without letting costs run away.</p></div>
       <div><h4>What I did</h4><ul class="did"><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Campaign restructure across Sponsored Products, Brands and Display.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Search term harvesting and negative keywords.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Bid and placement optimization.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Budget scaling on winning campaigns, with weekly reporting.</span></li></ul></div>
@@ -504,7 +506,7 @@ body.lock{overflow:hidden}
     <p class="case-tag"><span>03</span>Breaking a plateau · High-ticket brand</p>
     <h3>From $25K to $85K a month</h3>
     <p class="case-meta">Jan – Oct 2026 <i></i> Role: PPC and account manager</p>
-    <ul class="badges"><li><b>3.4x</b><span>monthly sales</span></li><li><b>~$85K</b><span>best month</span></li><li><b>$50K+</b><span>monthly ad sales, up from ~$9K</span></li><li><b>~22%</b><span>ACoS</span></li><li><b>3.5+</b><span>ROAS every month</span></li></ul>
+    <ul class="badges"><li><b>3.4x</b><span>Monthly sales</span></li><li><b>~$85K</b><span>Best month</span></li><li><b>$50K+</b><span>Monthly ad sales, up from ~$9K</span></li><li><b>~22%</b><span>ACoS</span></li><li><b>3.5+</b><span>ROAS every month</span></li></ul>
     <div class="story">
       <div><h4>Challenge</h4><p>A high-ticket brand stuck between $25K and $38K a month, with very small ad budgets.</p></div>
       <div><h4>What I did</h4><ul class="did"><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Scaled the ad budget step by step, only on campaigns that stayed profitable.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Added budget only where ROAS stayed above 3.5.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Agreed every budget step with the client before making it.</span></li></ul></div>
@@ -519,8 +521,8 @@ body.lock{overflow:hidden}
   <div class="case-body">
     <p class="case-tag"><span>04</span>Listing, SEO &amp; PPC · Premium product, ~$180</p>
     <h3>From under $6K to $65K+ a month in 60 days</h3>
-    <p class="case-meta">Dec 2025 – Oct 2026 <i></i> Role: Account manager: catalog, SEO and PPC</p>
-    <ul class="badges"><li><b>11.8x</b><span>growth in 60 days</span></li><li><b>$490K+</b><span>total sales</span></li><li><b>2,700+</b><span>units sold</span></li><li><b>9 of 9</b><span>months above $42K</span></li><li><b>$195</b><span>avg. order, up from $145</span></li></ul>
+    <p class="case-meta">Dec 2025 – Oct 2026 <i></i> Role: Account manager (catalog, SEO and PPC)</p>
+    <ul class="badges"><li><b>11.8x</b><span>Growth in 60 days</span></li><li><b>$490K+</b><span>Total sales</span></li><li><b>2,700+</b><span>Units sold</span></li><li><b>9 of 9</b><span>Months above $42K</span></li><li><b>$195</b><span>Avg. order, up from $145</span></li></ul>
     <div class="story">
       <div><h4>Challenge</h4><p>A single premium product, around $180, that was live but selling about one unit a day.</p></div>
       <div><h4>What I did</h4><ul class="did"><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Built the complete product catalog.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Optimized the listing with keyword-focused SEO.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Launched and managed the PPC campaigns.</span></li></ul></div>
@@ -536,7 +538,7 @@ body.lock{overflow:hidden}
     <p class="case-tag"><span>05</span>Peak season · FBA brand</p>
     <h3>Q4 sales 3x last year</h3>
     <p class="case-meta">Oct 1 – Dec 14, 2025 <i></i> Role: PPC and account manager</p>
-    <ul class="badges"><li><b>~$290K</b><span>Q4 sales</span></li><li><b>3x</b><span>Q4 2024</span></li><li><b>4.3x</b><span>Oct and Nov units</span></li><li><b>$1.15M+</b><span>2025 sales by mid-Dec</span></li></ul>
+    <ul class="badges"><li><b>~$290K</b><span>Q4 sales</span></li><li><b>3x</b><span>Compared to Q4 2024</span></li><li><b>4.3x</b><span>Oct and Nov units</span></li><li><b>$1.15M+</b><span>2025 sales by mid-Dec</span></li></ul>
     <div class="story">
       <div><h4>Challenge</h4><p>Sales faded through the second half of 2024, and Q4 2024 brought in only about $94K. The goal: Scale through peak season, beat last year and keep ads profitable.</p></div>
       <div><h4>What I did</h4><ul class="did"><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Took over the Amazon PPC and day-to-day account work from October 1 through the holiday peak.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Scaled budgets on the best sellers ahead of Black Friday and Cyber Monday, and pulled spend from products that weren't converting.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Reviewed search terms every week, adding negatives and moving winners into exact match to keep ads profitable as spend grew.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Watched stock levels with the client so the best sellers stayed in stock through the busiest weeks.</span></li></ul></div>
@@ -552,7 +554,7 @@ body.lock{overflow:hidden}
     <p class="case-tag"><span>06</span>PPC management · Home &amp; Kitchen</p>
     <h3>6.5 ROAS on a high-ticket brand</h3>
     <p class="case-meta">Nov 27 – Dec 27, 2025 <i></i> Role: PPC specialist</p>
-    <ul class="badges"><li><b>6.5</b><span>ROAS</span></li><li><b>~15%</b><span>ACoS</span></li><li><b>$100K+</b><span>ad sales</span></li><li><b>~$17K</b><span>ad spend</span></li><li><b>+286%</b><span>Nov sales YoY</span></li></ul>
+    <ul class="badges"><li><b>6.5</b><span>ROAS</span></li><li><b>~15%</b><span>ACoS</span></li><li><b>$100K+</b><span>Ad sales</span></li><li><b>~$17K</b><span>Ad spend</span></li><li><b>+286%</b><span>Nov sales YoY</span></li></ul>
     <div class="story">
       <div><h4>Challenge</h4><p>A high-ticket Home &amp; Kitchen brand with an average order around $740, where clicks get expensive fast. The goal: Grow sales without hurting profit.</p></div>
       <div><h4>What I did</h4><ul class="did"><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Moved winning search terms into exact-match scaling campaigns.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Cut low-intent spend.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Set bids by conversion rate.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Used PPC to lift organic rank.</span></li></ul></div>
@@ -568,7 +570,7 @@ body.lock{overflow:hidden}
     <p class="case-tag"><span>07</span>Catalog &amp; flat files · Jewelry brand</p>
     <h3>25,500+ SKUs managed with flat files</h3>
     <p class="case-meta">2026 <i></i> Role: Catalog and flat file lead</p>
-    <ul class="badges"><li><b>25,500+</b><span>SKUs</span></li><li><b>885</b><span>variation families</span></li><li><b>13–21</b><span>sizes per style</span></li><li><b>100%</b><span>uploads accepted</span></li></ul>
+    <ul class="badges"><li><b>25,500+</b><span>SKUs</span></li><li><b>885</b><span>Variation families</span></li><li><b>13–21</b><span>Sizes per style</span></li><li><b>100%</b><span>Uploads accepted</span></li></ul>
     <div class="story">
       <div><h4>Challenge</h4><p>A jewelry brand with thousands of ring styles, each sold in several widths and up to 21 sizes. Every style needs a parent listing and a child for each size, far too many to build one by one.</p></div>
       <div><h4>What I did</h4><ul class="did"><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Built Amazon flat files for every product line.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Set up 885 variation families by width and ring size, and kept reviews in place during variation merges.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Filled product type, browse path and GTIN exemptions in bulk.</span></li><li><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg><span>Uploaded in bulk and fixed errors until every record was accepted.</span></li></ul></div>
